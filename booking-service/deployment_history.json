@@ -1,0 +1,32 @@
+[
+  {
+    "id": "deploy-001",
+    "timestamp": "2026-05-27T08:00:00Z",
+    "service": "user-service",
+    "event": "deployment",
+    "version": "v1.2.0",
+    "status": "success",
+    "deployed_by": "ci-cd-pipeline",
+    "description": "Upgraded database connection pool settings and optimized user lookup queries."
+  },
+  {
+    "id": "config-002",
+    "timestamp": "2026-05-27T12:30:00Z",
+    "service": "payment-service",
+    "event": "config_change",
+    "version": "v1.1.4",
+    "status": "success",
+    "deployed_by": "admin-portal",
+    "description": "Updated external payment gateway timeout setting from 5s to 15s."
+  },
+  {
+    "id": "deploy-003",
+    "timestamp": "2026-05-27T16:15:00Z",
+    "service": "booking-service",
+    "event": "deployment",
+    "version": "v1.3.1-beta2",
+    "status": "success",
+    "deployed_by": "ci-cd-pipeline",
+    "description": "Implemented fast caching mechanism for booking sessions to reduce DB read overhead."
+  }
+]
